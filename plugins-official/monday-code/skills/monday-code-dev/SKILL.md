@@ -134,7 +134,7 @@ mapps tunnel:create -p 8080
 Then set the tunnel URL in monday.com Developer Center go to:
 Your app > Features > your app feature > Deployment > External hosting
 
-And put in the fielsd the tunnel URL (e.g. `https://548f50475f79.apps-tunnel.monday.app`)
+And put in the fields the tunnel URL (e.g. `https://548f50475f79.apps-tunnel.monday.app`)
 
 For frontend testing inside monday.com:
 - Use the local dev server URL (http://localhost:3000) as the feature's Deployment URL in Developer Center
